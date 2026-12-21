@@ -175,4 +175,160 @@ Training workflow:
 
 1. Load and preprocess the dataset.
 2. Tokenize news text using BERT.
-3. Process associated images using ResNet
+3. Process associated images using ResNet-18.
+4. Extract text and image features.
+5. Project and concatenate the features.
+6. Train the classification network.
+7. Validate model performance.
+8. Evaluate the selected checkpoint on the test dataset.
+
+## 📈 Experimental Results
+
+The selected model checkpoint achieved the following results on the held-out test subset.
+
+| Evaluation Metric | Result |
+|---|---:|
+| Test Accuracy | **80.25%** |
+| Macro Precision | 73.81% |
+| Macro Recall | 63.29% |
+| Macro F1-Score | 66.38% |
+| Weighted Precision | 80.45% |
+| Weighted Recall | 80.25% |
+| Weighted F1-Score | 79.69% |
+| Test Samples | 1,894 |
+| Test Loss | 1.1034 |
+
+### Validation Accuracy
+
+| Epoch | Validation Accuracy |
+|---|---:|
+| Epoch 1 | 76.87% |
+| Epoch 2 | 78.55% |
+| Epoch 3 | 79.60% |
+
+### Performance Analysis
+
+The model achieved 80.25% test accuracy on the evaluated subset.
+
+The weighted F1-score of 79.69% indicates good overall classification performance, while the lower macro F1-score of 66.38% highlights differences in performance across classes.
+
+These results demonstrate the potential of combining textual and visual representations for multimodal news classification.
+
+## 📋 Evaluation Metrics
+
+The model is evaluated using:
+
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+- Classification report.
+- Test loss.
+
+These metrics help evaluate the classification performance across all six output classes.
+
+## 📂 Project Structure
+
+```text
+Multimodal-Fake-News-Detection/
+│
+├── final multimodel.ipynb
+│
+├── README.md
+│
+└── .gitignore
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/akhilavishwanath/Multimodal-Fake-News-Detection.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Multimodal-Fake-News-Detection
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python3 -m venv venv
+```
+
+Activate it on macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install torch torchvision transformers pandas numpy scikit-learn pillow matplotlib jupyter
+```
+
+### 5. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open:
+
+```text
+final multimodel.ipynb
+```
+
+**Note:** Download and configure the Fakeddit dataset separately according to the dataset source and notebook requirements. Pretrained model weights and dataset files may also need to be downloaded.
+
+## 🔬 Research Significance
+
+This project explores the combination of natural language processing and computer vision for misinformation classification.
+
+By integrating BERT-based contextual text representations with ResNet-18 visual representations, the proposed framework considers multiple information sources rather than relying on text alone.
+
+The experimental evaluation provides insights into the effectiveness and challenges of multimodal classification, particularly when class distributions are imbalanced.
+
+## 🔮 Future Enhancements
+
+- Experiment with advanced transformer architectures.
+- Explore cross-modal attention mechanisms.
+- Improve classification performance on minority classes.
+- Integrate explainable AI techniques.
+- Develop a real-time fake news detection interface.
+- Evaluate the framework on additional datasets.
+- Improve robustness against missing or misleading images.
+
+## 👩‍💻 Author
+
+**Akhila Vishwanath**
+
+B.Tech – Artificial Intelligence and Machine Learning
+
+GitHub: [@akhilavishwanath](https://github.com/akhilavishwanath)
+
+## 📜 Dataset & References
+
+- Dataset: [Fakeddit – A New Multimodal Benchmark Dataset for Fine-Grained Fake News Detection](https://github.com/entitize/Fakeddit)
+- BERT: [Google Research – BERT](https://github.com/google-research/bert)
+- ResNet: [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+- Transformers: [Hugging Face Documentation](https://huggingface.co/docs/transformers)
+
+## 📄 License
+
+This project is developed for academic, educational, and research purposes.
+
+---
+
+<p align="center">
+  <b>📰 Multimodal Fake News Detection</b>
+  <br>
+  Combining NLP and Computer Vision to explore more reliable news classification.
+  <br><br>
+  ❤️ Developed by Akhila Vishwanath
+</p>
